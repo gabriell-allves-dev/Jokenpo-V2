@@ -1,4 +1,4 @@
-# 🧮 Jokenpô v2
+# 🐍 Jokenpô v2
 
 Um jogo de Jokenpô (Pedra, Papel e Tesoura) desenvolvido em Python, no qual o jogador enfrenta o computador em uma partida divertida e interativa.
 

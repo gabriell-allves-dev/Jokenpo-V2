@@ -7,7 +7,7 @@ echo   Instalando dependencias do projeto
 echo =====================================
 echo.
 
-python -m pip install pwinput
+py -m pip install pwinput
 
 echo.
 echo =====================================

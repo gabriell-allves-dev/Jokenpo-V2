@@ -38,3 +38,10 @@ Projeto desenvolvido para praticar conceitos básicos de Python, como:
 - Entrada e saída de dados (`input` e `print`).
 - Importação e utilização de módulos.
 - Geração de valores aleatórios com módulo `random`.
+
+## 👨‍💻 Autor
+Desenvolvido por: **Gabriel Alves**.
+GitHub: [@gabriell-allves-dev](https://github.com/gabriell-allves-dev) 
+
+---
+⭐ Se este projeto foi útil, considere deixar uma estrela no repositório!
